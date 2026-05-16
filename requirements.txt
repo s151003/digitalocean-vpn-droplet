@@ -1,0 +1,4 @@
+python-digitalocean>=1.17.0
+paramiko>=3.4.0
+wxPython>=4.2.0
+pytest>=8.0.0
